@@ -1,0 +1,32 @@
+.modules  {
+    color : rgb(199, 34, 34);
+}
+
+h1 {
+    color : green;
+}
+
+tbody > tr {
+    color: yellow;
+}
+
+.internal-link{
+    color :red;
+}
+
+a:hover{
+    color:violet;
+}
+thead > tr:nth-child(1){
+
+      background: grey;
+
+}
+tr:nth-child(2n){
+
+    background: grey;
+     
+}
+.first-p{
+    color: red;
+}
